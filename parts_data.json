@@ -1,0 +1,75 @@
+{
+  "lists": {
+    "Electronics Order": {
+      "title": "Electronics Order",
+      "parts": {
+        "RES001": {
+          "part_number": "RES001",
+          "quantity": 100,
+          "date_added": "2025-08-11T19:57:51.483531"
+        },
+        "CAP002": {
+          "part_number": "CAP002",
+          "quantity": 50,
+          "date_added": "2025-08-11T19:57:51.483532"
+        },
+        "IC003": {
+          "part_number": "IC003",
+          "quantity": 25,
+          "date_added": "2025-08-11T19:57:51.483533"
+        }
+      },
+      "status": "open",
+      "date_created": "2025-08-11T19:57:51.483520",
+      "date_closed": null
+    },
+    "Mechanical Parts": {
+      "title": "Mechanical Parts",
+      "parts": {
+        "BOLT001": {
+          "part_number": "BOLT001",
+          "quantity": 200,
+          "date_added": "2025-08-11T19:57:51.483534"
+        },
+        "NUT002": {
+          "part_number": "NUT002",
+          "quantity": 200,
+          "date_added": "2025-08-11T19:57:51.483536"
+        },
+        "WASHER003": {
+          "part_number": "WASHER003",
+          "quantity": 400,
+          "date_added": "2025-08-11T19:57:51.483537"
+        }
+      },
+      "status": "closed",
+      "date_created": "2025-08-11T19:57:51.483527",
+      "date_closed": "2025-08-11T19:57:51.483541"
+    },
+    "Hardware Order": {
+      "title": "Hardware Order",
+      "parts": {
+        "SCREW001": {
+          "part_number": "SCREW001",
+          "quantity": 100,
+          "date_added": "2025-08-11T19:57:51.483538"
+        },
+        "BOLT001": {
+          "part_number": "BOLT001",
+          "quantity": 150,
+          "date_added": "2025-08-11T19:57:51.483539"
+        }
+      },
+      "status": "open",
+      "date_created": "2025-08-11T19:57:51.483529",
+      "date_closed": null
+    }
+  },
+  "special_considerations": {
+    "considerations": {
+      "IC003": "ESD sensitive - handle with antistatic precautions",
+      "BOLT001": "Check torque specification - high strength required",
+      "CAP002": "Temperature sensitive - store in cool environment"
+    }
+  }
+}
